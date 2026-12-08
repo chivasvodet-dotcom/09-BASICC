@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>09 BASIC — USA Hudi 27 ₼</title>
+  <meta name="description" content="Fermuarlı, kapüşonlu USA hudi — ağ, boz və qara, 27 ₼. Bakı, 9-cu mikrorayon və ətrafına qapıda ödənişlə çatdırılma." />
+  <meta name="theme-color" content="#f2efe6" />
+  <meta property="og:title" content="09 BASIC — USA Hudi 27 ₼" />
+  <meta property="og:description" content="Fermuarlı, kapüşonlu USA hudi — ağ, boz və qara. Bakı, 9-cu mikrorayon və ətrafına qapıda ödənişlə çatdırılma." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="az_AZ" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%2315150f'/%3E%3Ctext%20x='32'%20y='44'%20font-family='Arial'%20font-size='26'%20font-weight='900'%20text-anchor='middle'%20fill='%23cdfb4f'%3E09%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+
+  <!-- yuxarı zolaq -->
+  <div class="announce">
+    <span class="announce-dot" aria-hidden="true"></span>
+    <span>İlk drop açıqdır — USA hudi, üç rəng, 27 ₼</span>
+    <span class="announce-side">9-cu mikrorayon • Bakı</span>
+  </div>
+
+  <!-- başlıq -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">09 BASIC<span class="brand-dot">.</span></span>
+        <span class="brand-sub">STORE • BAKI</span>
+      </a>
+
+      <nav class="nav" aria-label="Əsas menyu">
+        <a href="#products">Məhsul</a>
+        <a href="#how">Necə işləyir?</a>
+        <a href="#contact">Əlaqə</a>
+      </nav>
+
+      <button type="button" class="cart-btn" id="cartBtn" aria-expanded="false" aria-controls="drawer">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+          <path d="M3 6h18"></path>
+          <path d="M16 10a4 4 0 0 1-8 0"></path>
+        </svg>
+        <span>Səbət</span>
+        <span class="cart-count" id="cartCount" hidden>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- hero -->
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Bakı • Drop 001</p>
+        <h1>Bir hudi.<br /><span class="mark">Hər gün.</span></h1>
+        <p class="hero-text">
+          Fermuarlı, kapüşonlu, USA printli. Ağ, boz və qara — üç rəng, bir qiymət.
+          Sifariş WhatsApp ilə, ödəniş qapıda.
+        </p>
+
+        <div class="hero-cta">
+          <a class="btn btn-dark" href="#products">
+            Hudini seç
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"></path>
+              <path d="m13 6 6 6-6 6"></path>
+            </svg>
+          </a>
+          <a class="btn btn-outline" id="heroWhatsapp" href="#" target="_blank" rel="noopener">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9 9 0 0 1-3.8-.9L3 20l1-4.1a8.4 8.4 0 1 1 17-4.4Z"></path>
+            </svg>
+            WhatsApp
+          </a>
+        </div>
+
+        <div class="hero-meta" aria-label="Mağaza məlumatları">
+          <div class="hero-meta-item">
+            <strong><span id="heroPrice">27</span> ₼</strong>
+            <span>bir hudi</span>
+          </div>
+          <div class="hero-meta-item">
+            <strong>S — XL</strong>
+            <span>ölçü seçimi</span>
+          </div>
+          <div class="hero-meta-item">
+            <strong>Qapıda</strong>
+            <span>ödəniş</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-stage" aria-hidden="true">
+        <div class="stage-blob"></div>
+        <div class="stage-ring"></div>
+        <div class="hero-tees" id="heroTees"></div>
+
+        <div class="float-tag tag-price">
+          <span>qiymət</span>
+          <strong>27 ₼</strong>
+        </div>
+        <div class="float-tag tag-fabric">
+          <span>model</span>
+          <strong>Fermuarlı hudi</strong>
+        </div>
+        <div class="stage-caption">DROP 001 <span>—</span> USA</div>
+      </div>
+    </section>
+
+    <!-- hərəkətli zolaq -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>09 BASIC <i>✦</i> USA HOODIE <i>✦</i> QAPIODA ÖDƏNİŞ <i>✦</i> BAKI <i>✦</i></span>
+        <span>09 BASIC <i>✦</i> USA HOODIE <i>✦</i> QAPIODA ÖDƏNİŞ <i>✦</i> BAKI <i>✦</i></span>
+      </div>
+    </div>
+
+    <!-- məhsullar -->
+    <section class="products wrap" id="products">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Drop 001 — USA Hudi</p>
+          <h2>Üç rəng. Bir model.</h2>
+        </div>
+        <p class="section-note">27 ₼ • S, M, L, XL<br />Qapıda ödəniş</p>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <!-- necə işləyir -->
+    <section class="how" id="how">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Sadə proses</p>
+            <h2>Necə işləyir?</h2>
+          </div>
+          <p class="section-note">Üç addım.<br />Yaxın əraziyə çatdırılma.</p>
+        </div>
+
+        <div class="steps">
+          <article class="step">
+            <span class="step-num">01</span>
+            <h3>Rəng və ölçü seç</h3>
+            <p>Ağ, boz və ya qara. Ölçüyə əmin deyilsənsə, WhatsApp-da soruş — birlikdə seçək.</p>
+          </article>
+          <article class="step">
+            <span class="step-num">02</span>
+            <h3>Sifarişi göndər</h3>
+            <p>Ad, telefon və ünvanı yaz. Hazır sifariş mesajı WhatsApp-da açılır.</p>
+          </article>
+          <article class="step">
+            <span class="step-num">03</span>
+            <h3>Qapıda al</h3>
+            <p>9-cu mikrorayon və yaxın ərazilərə çatdırırıq. Ödənişi məhsulu alanda edirsən.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- etibar -->
+    <section class="trust wrap" aria-label="Niyə 09 BASIC?">
+      <article class="trust-item">
+        <span class="trust-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"></path>
+            <circle cx="12" cy="10" r="2.6"></circle>
+          </svg>
+        </span>
+        <div>
+          <h3>Yerli çatdırılma</h3>
+          <p>Yalnız Bakı və yaxın ərazilər. Uzaq şəhərlərə göndəriş yoxdur.</p>
+        </div>
+      </article>
+
+      <article class="trust-item">
+        <span class="trust-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2.5" y="5" width="19" height="14" rx="3"></rect>
+            <path d="M2.5 10h19"></path>
+            <path d="M6.5 15h3"></path>
+          </svg>
+        </span>
+        <div>
+          <h3>Qapıda ödəniş</h3>
+          <p>Məhsulu görüb yoxladıqdan sonra ödəyirsən. Kart məlumatı lazım deyil.</p>
+        </div>
+      </article>
+
+      <article class="trust-item">
+        <span class="trust-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9 9 0 0 1-3.8-.9L3 20l1-4.1a8.4 8.4 0 1 1 17-4.4Z"></path>
+          </svg>
+        </span>
+        <div>
+          <h3>Rahat seçim</h3>
+          <p>Ölçüyə əmin deyilsən? Yaz, birlikdə seçək. Sual vermək pulsuzdur.</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- kömək zolağı -->
+    <section class="help-band wrap">
+      <div class="help-inner">
+        <div class="help-copy">
+          <p class="eyebrow eyebrow-light"><span class="eyebrow-dot" aria-hidden="true"></span> Kömək lazımdır?</p>
+          <h2>Ölçüyə əmin<br /> deyilsən?</h2>
+          <p>WhatsApp-da yaz. Hansı ölçünün sənə uyğun olduğunu birlikdə seçək. Sifariş qapıda ödənişlə.</p>
+        </div>
+        <a class="btn btn-lime" id="ctaWhatsapp" href="#" target="_blank" rel="noopener">
+          WhatsApp-da yaz
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7"></path>
+            <path d="M7 7h10v10"></path>
+          </svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- altlıq -->
+  <footer class="footer" id="contact">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="brand-mark" id="footerBrand">09 BASIC<span class="brand-dot">.</span></span>
+          <p>Sadə, rahat, gündəlik. Bakıda kiçik bir drop.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Keçidlər</h3>
+          <a href="#products">Məhsul</a>
+          <a href="#how">Necə işləyir?</a>
+          <a href="#top">Yuxarı qalx</a>
+        </div>
+
+        <div class="footer-col">
+          <h3>Əlaqə</h3>
+          <a id="footerWhatsapp" href="#" target="_blank" rel="noopener">WhatsApp — 055 592 25 92</a>
+          <a id="footerInstagram" href="#" target="_blank" rel="noopener" hidden>Instagram</a>
+          <span>Bakı, 9-cu mikrorayon və ətrafı</span>
+          <span>Qapıda ödəniş</span>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> 09 BASIC</span>
+        <span>Bakı daxili çatdırılma • Qapıda ödəniş</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- overlay -->
+  <div class="overlay" id="overlay" hidden></div>
+
+  <!-- səbət -->
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true" inert>
+    <div class="drawer-head">
+      <div>
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Sifariş</p>
+        <h2 id="drawerTitle">Səbətim</h2>
+      </div>
+      <button type="button" class="icon-btn" id="closeDrawer" aria-label="Səbəti bağla">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <path d="m6 6 12 12M18 6 6 18"></path>
+        </svg>
+      </button>
+    </div>
+
+    <div class="drawer-scroll">
+      <div class="drawer-body">
+        <div class="cart-empty" id="cartEmpty">
+        <span class="cart-empty-art" aria-hidden="true">
+          <svg viewBox="0 0 300 320" width="90" height="96">
+            <path d="M104 92 C96 56 118 30 150 30 C182 30 204 56 196 92 L186 96 C180 82 166 76 150 76 C134 76 120 82 114 96 Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"></path>
+            <path d="M150 82 C168 82 184 86 196 92 L234 106 L264 172 L232 186 L214 148 L214 288 C214 298 206 304 196 304 L104 304 C94 304 86 298 86 288 L86 148 L68 186 L36 172 L66 106 L104 92 C116 86 132 82 150 82 Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"></path>
+            <path d="M118 88 C124 70 136 62 150 62 C164 62 176 70 182 88 C172 96 162 99 150 99 C138 99 128 96 118 88 Z" fill="none" stroke="currentColor" stroke-width="1.6"></path>
+            <line x1="150" y1="99" x2="150" y2="302" stroke="currentColor" stroke-width="2.2"></line>
+            <text x="112" y="158" text-anchor="middle" fill="currentColor" font-family="Inter Tight, sans-serif" font-size="18" font-weight="900" letter-spacing="1">USA</text>
+          </svg>
+        </span>
+        <h3>Səbətin boşdur</h3>
+        <p>Bir hudi seç — 27 ₼. Ağ, boz və ya qara.</p>
+        <a class="btn btn-dark" href="#products" id="emptyShop">Hudilərə bax</a>
+      </div>
+
+      <div class="cart-items" id="cartItems"></div>
+    </div>
+
+    <div class="drawer-foot" id="drawerFoot" hidden>
+      <div class="total-row">
+        <span>Cəmi</span>
+        <strong id="cartTotal">0 ₼</strong>
+      </div>
+      <p class="delivery-note" id="deliveryNote">Bakı, 9-cu mikrorayon və ətrafı • Qapıda ödəniş</p>
+
+      <form class="order-form" id="orderForm" novalidate>
+        <div class="field">
+          <label for="customerName">Ad</label>
+          <input id="customerName" name="name" type="text" autocomplete="name" placeholder="Adını yaz" required />
+        </div>
+
+        <div class="field">
+          <label for="customerPhone">Telefon</label>
+          <input id="customerPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="050 000 00 00" required />
+        </div>
+
+        <div class="field">
+          <label for="customerAddress">Ünvan</label>
+          <input id="customerAddress" name="address" type="text" autocomplete="street-address" placeholder="Rayon / küçə / bina" />
+        </div>
+
+        <div class="field">
+          <label for="customerNote">Qeyd <span>(istəyə bağlı)</span></label>
+          <input id="customerNote" name="note" type="text" placeholder="Ölçü, rəng, çatdırılma vaxtı..." />
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">
+          WhatsApp ilə sifariş et
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14"></path>
+            <path d="m13 6 6 6-6 6"></path>
+          </svg>
+        </button>
+
+        <p class="form-hint">Sifariş mesajı WhatsApp-da açılır — orada təsdiqləyirsən.</p>
+        <button type="button" class="link-btn" id="clearCart">Səbəti təmizlə</button>
+      </form>
+      </div>
+    </div>
+  </aside>
+
+  <!-- məhsul pəncərəsi -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <button type="button" class="icon-btn modal-close" id="closeModal" aria-label="Pəncərəni bağla">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <path d="m6 6 12 12M18 6 6 18"></path>
+        </svg>
+      </button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
